@@ -1,0 +1,12 @@
+{
+	"title": "Website Ltd",
+	"description": "Professional website creator",
+	"url": "https://example.com",
+	"language": "en",
+	"foundation": "2025",
+	"author": {
+		"name": "John Doe",
+		"email": "doe@example.com",
+		"phone": "+1234567890"
+	}
+}

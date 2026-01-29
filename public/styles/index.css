@@ -1,0 +1,95 @@
+* {
+	box-sizing: border-box;
+}
+
+@view-transition {
+	navigation: auto;
+}
+
+html,
+body {
+	padding: 0;
+	margin: 0 auto;
+	font-family: var(--font-family);
+	font-size: var(--font-size-text);
+	color: var(--color-text);
+	background-color: var(--color-background);
+}
+
+html {
+	overflow-y: scroll;
+	min-height: 100vh;
+}
+
+main {
+	max-width: var(--width-main);
+}
+
+img[width][height] {
+	height: auto;
+}
+
+video,
+iframe {
+	width: 100%;
+	height: auto;
+	margin-bottom: 1rem;
+}
+
+hr {
+	height: 1px;
+	background: transparent;
+	color: color-mix(
+		in srgb,
+		var(--color-text),
+		transparent var(--transparency-line)
+	);
+}
+
+/* LINKS */
+
+a[href] {
+	color: var(--color-link);
+}
+
+a[href]:visited {
+	color: var(--color-link__visited);
+}
+
+a[href]:hover,
+a[href]:active {
+	color: var(--color-link__active);
+}
+
+a,
+a u {
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.175em;
+	text-decoration-color: color-mix(
+		in srgb,
+		currentColor,
+		transparent var(--transparency-line)
+	);
+	text-decoration-skip: none;
+	text-decoration-skip-ink: none;
+	transition:
+		color 0.25s ease-in,
+		text-decoration-color 0.25s ease-in;
+}
+
+a:hover,
+a:hover u {
+	text-decoration-color: currentColor;
+	transition:
+		color 0.05s ease-in,
+		text-decoration-color 0.05s ease-in;
+}
+
+a:visited:hover,
+a:visited:hover u {
+	text-decoration-color: currentColor;
+	transition:
+		color 0.05s ease-in,
+		text-decoration-color 0.05s ease-in;
+}
