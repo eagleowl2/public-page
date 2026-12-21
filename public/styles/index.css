@@ -21,8 +21,51 @@ html {
 	min-height: 100vh;
 }
 
+@media (max-width: 800px) {
+	html,
+	body {
+		margin: 0 2%;
+	}
+}
+
+body,
 main {
 	max-width: var(--width-main);
+}
+
+main {
+	padding-top: 2rem;
+	padding-bottom: 3rem;
+}
+
+p,
+ul,
+ol {
+	margin-top: 0;
+	margin-bottom: 1rem;
+	line-height: 1.25;
+	text-wrap-style: pretty;
+}
+
+h2,
+h3,
+h4 {
+	margin-bottom: 0.5rem;
+}
+
+@media (max-width: 500px) {
+	p,
+	ul,
+	ol {
+		hyphens: auto;
+		hyphenate-limit-chars: 9 5 4;
+		-webkit-hyphenate-limit-before: 5;
+		-webkit-hyphenate-limit-after: 4;
+	}
+
+	html {
+		font-size: calc(var(--font-size-text) * 0.8);
+	}
 }
 
 img[width][height] {

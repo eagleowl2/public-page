@@ -1,12 +1,5 @@
-{
-	"title": "Website Ltd",
-	"description": "Professional website creator",
-	"url": "https://example.com",
-	"language": "en",
-	"foundation": "2025",
-	"author": {
-		"name": "John Doe",
-		"email": "doe@example.com",
-		"phone": "+1234567890"
-	}
+﻿{
+	"title": "Alexander Rusinov",
+	"description": "Folk of the unseen: I listen where biology dreams and sometimes screams.",
+	"language": "en"
 }

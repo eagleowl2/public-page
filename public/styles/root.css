@@ -1,5 +1,5 @@
 :root {
-	--font-family: -apple-system, system-ui, sans-serif;
+	--font-family: "Arsenal", -apple-system, system-ui, sans-serif;
 	--font-family-monospace:
 		Consolas, Menlo, Monaco, Andale Mono WT, Andale Mono, Lucida Console,
 		Lucida Sans Typewriter, DejaVu Sans Mono, Bitstream Vera Sans Mono,
@@ -20,6 +20,7 @@
 	--color-link: light-dark(#007bff, #007bff);
 	--color-link__hover: light-dark(#0056b3, #0056b3);
 	--color-link__visited: light-dark(#b24bab, #b24bab);
+	--color-link__active: light-dark(#e72c2c, #e72c2c);
 	--color-codeBackground: color-mix(
 		in srgb,
 		var(--color-text),
@@ -30,7 +31,7 @@
 :root {
 	--transparency-line: 80%;
 	--width-main: 40rem;
-	--font-size-text: 1.125rem;
+	--font-size-text: 1.25rem;
 	--font-size-caption: 0.825rem;
 	--font-size-h1: 3rem;
 	--font-size-h2: 2rem;

@@ -14,10 +14,10 @@
 		<meta name="og:site_name" content="{{ metadata.title }}" />
 		{% block styles %}
 		<style>
+			{% include "public/styles/fonts.css"  %}
 			{% include "public/styles/root.css" %}
-		</style>
-		<style>
 			{% include "public/styles/index.css" %}
+			{% include "public/styles/extra.css" %}
 		</style>
 		{% endblock %}
 
